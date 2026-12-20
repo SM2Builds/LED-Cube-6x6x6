@@ -33,11 +33,8 @@ Our project was inspired by the following build:
 
 This was one of my first attempts at designing my own electronics. A project I still enjoy looking back on.
 
-\## License
+## License
 
-
-
-\- Firmware is licensed under the \[MIT License](LICENSE-MIT.txt).
-
-\- Hardware and mechanical design files are licensed under the \[CERN Open Hardware Licence v2 – Permissive](LICENSE-HARDWARE.txt).
+- Firmware is licensed under the [MIT License](LICENSE-MIT.txt).
+- Hardware and mechanical design files are licensed under the [CERN Open Hardware Licence v2 – Permissive](LICENSE-HARDWARE.txt).
 
