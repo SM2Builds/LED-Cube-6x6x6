@@ -1,0 +1,9309 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1ce98e5d-267d-480e-80d8-600b7135e79f")
+	(paper "User" 540.3088 210.0072)
+	(lib_symbols
+		(symbol "led-cube_V2-eagle-import:74595N"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -5.08 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "led-cube_V2:DIP16"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8-Bit Shift Register (Serial to Parallel)\n\nhttp://cdn.sparkfun.com/datasheets/BreakoutBoards/MM74HC595.pdf Datasheet\n\nSparkFun Products\n\n• https://www.sparkfun.com/products/10680 SparkFun Shift Register Breakout - 74HC595 (BOB-10680)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74595N_1_0"
+				(polyline
+					(pts
+						(xy -5.08 12.7) (xy -5.08 -15.24)
+					)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -15.24) (xy 10.16 -15.24)
+					)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 12.7) (xy -5.08 12.7)
+					)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -15.24) (xy 10.16 12.7)
+					)
+					(stroke
+						(width 0.4064)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "QB"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "QC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "QD"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "QE"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "QF"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "QG"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "QH"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -12.7 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "QH*"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "RCK"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 10.16 0)
+					(length 2.54)
+					(name "SER"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "QA"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "led-cube_V2-eagle-import:ARDUINO_UNO_R3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "B"
+				(at -9.652 31.242 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -10.16 -30.734 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "led-cube_V2:ARDUINO_R3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Arduino R3 Footprint with SPI header  Arduino Uno R3 Compatible Footprint. Matches PCB size of the original board.\n\nSparkFun Products:\n\n• SAMD21 Dev Breakout\n• RedBoard\n• R3 Stackable Headers"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ARDUINO_UNO_R3_1_0"
+				(polyline
+					(pts
+						(xy -10.16 30.48) (xy 10.16 30.48)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -30.48) (xy -10.16 30.48)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 30.48) (xy 10.16 -30.48)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -30.48) (xy -10.16 -30.48)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "3.3V"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "5V"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "5V"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 27.94 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A0"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 25.4 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 22.86 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 20.32 0)
+					(length 2.54)
+					(name "A3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 17.78 0)
+					(length 2.54)
+					(name "A4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 15.24 0)
+					(length 2.54)
+					(name "A5"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "AREF"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "AREF"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 27.94 180)
+					(length 2.54)
+					(name "D0"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D0"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 25.4 180)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 22.86 180)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 20.32 180)
+					(length 2.54)
+					(name "*D3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 17.78 180)
+					(length 2.54)
+					(name "D4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(name "*D5"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D5"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 12.7 180)
+					(length 2.54)
+					(name "*D6"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D6"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(name "D7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D7"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "D8"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D8"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "*D9"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D9"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "*D10"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D10"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "*D11"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D11"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "D12"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D12"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "D13"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "D13"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -27.94 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "GND@1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -10.16 0)
+					(length 2.54)
+					(name "GND@0"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "GND@2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -7.62 0)
+					(length 2.54)
+					(name "GND@1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "GND@3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "GND@2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "GND@4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 10.16 0)
+					(length 2.54)
+					(name "IOREF"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "IOREF"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -17.78 0)
+					(length 2.54)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "MISO"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -20.32 0)
+					(length 2.54)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "MOSI"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 7.62 0)
+					(length 2.54)
+					(name "~{RESET}@1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "RESET@1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -25.4 0)
+					(length 2.54)
+					(name "~{RESET}@2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "RESET@2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -22.86 0)
+					(length 2.54)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "SCK"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "SCL"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "SDA"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -15.24 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "VCC"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "VIN"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "led-cube_V2-eagle-import:MOUNT-HOLE3.2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 2.032 0.5842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.032 -2.4638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "led-cube_V2:3,2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "MOUNTING HOLE with drill center marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MOUNT-HOLE3.2_1_0"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.0508)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.898 0.898)
+					(end 1.27 0)
+					(stroke
+						(width 1.524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.508) (xy 0 -0.508)
+					)
+					(stroke
+						(width 0.0508)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.0508)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 2.032)
+					(stroke
+						(width 0.0508)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid -0.898 -0.898)
+					(end -1.27 0)
+					(stroke
+						(width 1.524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 2.794 0.5842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.794 -2.4638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "led-cube_V2:2,8-PAD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "MOUNTING PAD, round"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MOUNT-PAD-ROUND2.8_1_0"
+				(arc
+					(start 2.032 -0.254)
+					(mid 1.448 -1.448)
+					(end 0.254 -2.032)
+					(stroke
+						(width 1.016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 2.032)
+					(mid 1.448 1.448)
+					(end 2.032 0.254)
+					(stroke
+						(width 1.016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.032 0.254)
+					(mid -1.448 1.448)
+					(end -0.254 2.032)
+					(stroke
+						(width 1.016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -2.032)
+					(mid -1.448 -1.448)
+					(end -2.032 -0.254)
+					(stroke
+						(width 1.016)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 1.524)
+					(stroke
+						(width 0.0508)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "MOUNT"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "B2,8"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Value" ""
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.778)
+					)
+					(justify top)
+				)
+			)
+			(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic Resistor Package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RESISTORAXIAL-0.3-KIT_1_0"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.159 1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.016) (xy -1.524 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.016) (xy -0.889 1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.889 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -1.016) (xy 0.381 1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.016) (xy 1.651 1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 1.016) (xy 2.286 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.016) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "P$1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "P$2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Reihe 3"
+		(exclude_from_sim no)
+		(at 289.56 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "1318866d-048c-481c-bb0f-77251f3630a7")
+	)
+	(text "Reihe 2"
+		(exclude_from_sim no)
+		(at 223.52 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "6533852b-b85b-496d-8d69-d4a68dd9fed6")
+	)
+	(text "Reihe 1"
+		(exclude_from_sim no)
+		(at 175.26 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d66aee5-bc6f-4461-93d5-7285f978506b")
+	)
+	(text "Level"
+		(exclude_from_sim no)
+		(at 114.3 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5849c6a-f8df-46cc-8997-376ad1c4f936")
+	)
+	(text "Reihe 5"
+		(exclude_from_sim no)
+		(at 408.94 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce174550-f0a0-47d3-a507-279e8fc1e9d6")
+	)
+	(text "Reihe 6"
+		(exclude_from_sim no)
+		(at 464.82 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "e561db35-a741-441d-be82-beeba1acbdfb")
+	)
+	(text "Reihe 4"
+		(exclude_from_sim no)
+		(at 360.68 99.06 0)
+		(effects
+			(font
+				(size 1.778 1.5113)
+			)
+			(justify left bottom)
+		)
+		(uuid "f79cb645-c3df-4c7f-80cf-ae6951dcc80f")
+	)
+	(junction
+		(at 167.64 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "006a999d-0a85-40f9-8ed0-c92a3a2dc606")
+	)
+	(junction
+		(at 91.44 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0deee69f-0b0f-4f58-8fc0-dcf4c24d4c35")
+	)
+	(junction
+		(at 213.36 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10c726b5-27ed-4548-90cc-ad84da9f420b")
+	)
+	(junction
+		(at 350.52 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19e64fc3-5309-4e9c-becc-bdd02ebca7bf")
+	)
+	(junction
+		(at 165.1 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24b30bfe-16b1-4406-b148-7604c9173895")
+	)
+	(junction
+		(at 53.34 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2618c194-a087-418d-8023-73eba5a8641a")
+	)
+	(junction
+		(at 375.92 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d20fadd-6d0b-4ae5-aacd-754f24025e88")
+	)
+	(junction
+		(at 398.78 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a1a3574-b344-470e-a66f-435b798af350")
+	)
+	(junction
+		(at 210.82 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bb6d13c-2b9c-4ed4-b57f-db237c0d7095")
+	)
+	(junction
+		(at 215.9 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e0bb608-e9ad-4cfd-9a76-c1858a8aca39")
+	)
+	(junction
+		(at 454.66 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61863f4c-eb66-45cc-a2cf-664a7002612b")
+	)
+	(junction
+		(at 281.94 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65bd1df9-3f43-41b5-a7af-b6a11ff2b89e")
+	)
+	(junction
+		(at 347.98 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "685e7a78-3aa6-4add-b786-99f1a8388c6b")
+	)
+	(junction
+		(at 279.4 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "764f4563-fcdc-4026-aead-033aca73ed5f")
+	)
+	(junction
+		(at 396.24 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80a12292-be65-4e9f-9434-51251fd2e243")
+	)
+	(junction
+		(at 350.52 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82a2302f-b107-4e35-9dae-dda69a0167a5")
+	)
+	(junction
+		(at 53.34 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a73d0bb-839e-4b1e-a49f-fcb3278d0fb9")
+	)
+	(junction
+		(at 106.68 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90218fba-366d-4e6c-92bd-f88145cb0607")
+	)
+	(junction
+		(at 353.06 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95341092-6f30-41ff-a5b1-d82285361186")
+	)
+	(junction
+		(at 353.06 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "968b8846-00fe-437e-9ab2-289dda53b1c3")
+	)
+	(junction
+		(at 106.68 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5b242b4-d24a-4c7b-8e3a-636479a0e69d")
+	)
+	(junction
+		(at 276.86 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7ce3a3e-ff8a-4d52-8d45-83d2d028f15f")
+	)
+	(junction
+		(at 401.32 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8f4942d-c7a6-446f-9fe7-2bcc76c7f7d8")
+	)
+	(junction
+		(at 424.18 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0284638-4861-4f94-af54-94b30fff2ebc")
+	)
+	(junction
+		(at 304.8 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5c42569-f9f3-42d9-960b-125bd7f2080a")
+	)
+	(junction
+		(at 454.66 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba2b7d94-744d-4c8a-bcd0-57e177285c96")
+	)
+	(junction
+		(at 279.4 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb61801e-4930-456e-94df-78d5d8d1c6d0")
+	)
+	(junction
+		(at 281.94 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c02ac109-fa88-4a96-8dca-63460d89953b")
+	)
+	(junction
+		(at 88.9 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4394e44-66b6-44b1-a470-9253f47622e6")
+	)
+	(junction
+		(at 215.9 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4badc95-f059-4302-a61a-6f9a58c27d47")
+	)
+	(junction
+		(at 238.76 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5abb3eb-0cc6-4049-814e-01ab66dc732d")
+	)
+	(junction
+		(at 167.64 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4fdc3ff-8a8f-439a-afd6-5b5bb2198bb6")
+	)
+	(junction
+		(at 190.5 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d65065c3-a38e-4959-9d36-c571a98b49fb")
+	)
+	(junction
+		(at 401.32 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de58f879-1dcd-45ee-8713-38d7ebbd98d4")
+	)
+	(junction
+		(at 165.1 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8dbf774-1c49-4055-b3b1-feab661848cb")
+	)
+	(junction
+		(at 398.78 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8f159f3-7454-483e-a6c5-9436a5447779")
+	)
+	(junction
+		(at 129.54 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efd02a21-40aa-4c6d-9180-309c7fca9257")
+	)
+	(junction
+		(at 104.14 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2e46862-14d5-451c-8fc8-7d0c114ef6c5")
+	)
+	(junction
+		(at 213.36 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbb69470-7d43-43d5-a7f0-1822cda777a0")
+	)
+	(wire
+		(pts
+			(xy 477.52 116.84) (xy 487.68 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0119bf71-6645-4d8d-b1c8-725e672b616e")
+	)
+	(wire
+		(pts
+			(xy 187.96 114.3) (xy 190.5 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0161f6fe-4bff-47f0-ab02-f102ff2316da")
+	)
+	(wire
+		(pts
+			(xy 187.96 119.38) (xy 190.5 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0309bf6f-c451-4120-8b8e-10c837dd9764")
+	)
+	(wire
+		(pts
+			(xy 132.08 111.76) (xy 132.08 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "03d7295a-dd13-406d-8500-82c2b32fad56")
+	)
+	(wire
+		(pts
+			(xy 213.36 139.7) (xy 279.4 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "04243535-398c-4803-b3ae-06704ff4be85")
+	)
+	(wire
+		(pts
+			(xy 91.44 139.7) (xy 165.1 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "05a3d113-bf74-45a7-b660-bd5c84a2a76b")
+	)
+	(wire
+		(pts
+			(xy 55.88 129.54) (xy 53.34 129.54)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "06e33d1f-9ab0-47d2-932b-de838bae9268")
+	)
+	(wire
+		(pts
+			(xy 302.26 114.3) (xy 304.8 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "07dc85ef-1066-49e6-940b-4b44cbd90455")
+	)
+	(wire
+		(pts
+			(xy 421.64 116.84) (xy 431.8 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "07e6f4f1-da43-4469-925f-513452e5abb0")
+	)
+	(wire
+		(pts
+			(xy 401.32 167.64) (xy 454.66 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "09967af4-10c1-407b-9297-d20eddec42ac")
+	)
+	(wire
+		(pts
+			(xy 187.96 124.46) (xy 190.5 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "09f41051-1aa9-4ddd-aa10-4962163dd68c")
+	)
+	(wire
+		(pts
+			(xy 106.68 167.64) (xy 167.64 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0a61cc12-dd5b-434f-a89f-4b9c6fb596bc")
+	)
+	(wire
+		(pts
+			(xy 375.92 93.98) (xy 398.78 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0c16f78e-1cf3-4c79-ba29-a2776fd22689")
+	)
+	(wire
+		(pts
+			(xy 421.64 111.76) (xy 431.8 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0c483789-4a8c-4576-b885-7fa3923cf6dd")
+	)
+	(wire
+		(pts
+			(xy 167.64 167.64) (xy 215.9 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0db34911-0d4f-4c73-a8c3-bdae6d527dc2")
+	)
+	(wire
+		(pts
+			(xy 421.64 114.3) (xy 424.18 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0dd6b3e3-b82d-4a46-bba9-c3413a1497ee")
+	)
+	(wire
+		(pts
+			(xy 127 124.46) (xy 157.48 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1615ee57-2e77-4a4d-bca5-ca04c6085b05")
+	)
+	(wire
+		(pts
+			(xy 454.66 121.92) (xy 454.66 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "17fb4175-066f-4f89-8be9-b3ac61027c35")
+	)
+	(wire
+		(pts
+			(xy 396.24 109.22) (xy 401.32 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1965a009-4c1e-4fcb-bc99-303dd71d6012")
+	)
+	(wire
+		(pts
+			(xy 477.52 119.38) (xy 480.06 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1ac0bb3e-4460-422f-ba8f-4dd1607ecf72")
+	)
+	(wire
+		(pts
+			(xy 106.68 127) (xy 106.68 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1d90f221-b67b-454a-adba-2fc0ff716d05")
+	)
+	(wire
+		(pts
+			(xy 165.1 93.98) (xy 190.5 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1e1fbab0-a5c6-4dc0-b766-a62f9f4fc734")
+	)
+	(wire
+		(pts
+			(xy 236.22 124.46) (xy 238.76 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2051cb60-ff39-4940-81b7-a53403e89405")
+	)
+	(wire
+		(pts
+			(xy 304.8 104.14) (xy 304.8 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "20d6f010-2f13-49c3-8009-7af7e8ed6d72")
+	)
+	(wire
+		(pts
+			(xy 50.8 167.64) (xy 53.34 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2293dc2c-20dc-43a2-8213-d6a5414f10b6")
+	)
+	(wire
+		(pts
+			(xy 127 119.38) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "23d029f2-5cb5-46ab-8fc0-8f090b18ed6b")
+	)
+	(wire
+		(pts
+			(xy 215.9 121.92) (xy 215.9 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "27aa26d2-ee83-4010-87ad-1cbe873948f7")
+	)
+	(wire
+		(pts
+			(xy 457.2 121.92) (xy 454.66 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "28a0a9e3-9edf-4781-a204-7e6b3516ff6c")
+	)
+	(wire
+		(pts
+			(xy 347.98 109.22) (xy 353.06 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "296527d1-805a-4863-82b4-85aca4a98383")
+	)
+	(wire
+		(pts
+			(xy 302.26 119.38) (xy 304.8 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2a532e1b-d0b3-49f4-aca2-00fc9fe731e7")
+	)
+	(wire
+		(pts
+			(xy 53.34 160.02) (xy 53.34 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2c1a26d5-5145-46cf-9050-be1027315f54")
+	)
+	(wire
+		(pts
+			(xy 132.08 81.28) (xy 132.08 78.74)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2e4068f7-e0a9-4b6a-b247-fe27f0014939")
+	)
+	(wire
+		(pts
+			(xy 401.32 121.92) (xy 401.32 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2eb608da-7356-4785-a696-0cb14de9ac66")
+	)
+	(wire
+		(pts
+			(xy 276.86 142.24) (xy 347.98 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "30559cb7-e2f8-411a-9b5a-f3d53ce06a12")
+	)
+	(wire
+		(pts
+			(xy 276.86 109.22) (xy 281.94 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "31826c55-2801-4da5-a3b2-c973c93683b8")
+	)
+	(wire
+		(pts
+			(xy 88.9 142.24) (xy 162.56 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3191107a-6a15-4fe0-8430-00a889f3888e")
+	)
+	(wire
+		(pts
+			(xy 236.22 121.92) (xy 246.38 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3262b797-cbc5-42b6-b0aa-420e91837981")
+	)
+	(wire
+		(pts
+			(xy 152.4 121.92) (xy 152.4 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "34fb09b6-8698-4a3e-b0f7-f5a39c28c11e")
+	)
+	(wire
+		(pts
+			(xy 187.96 127) (xy 208.28 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "350d4e88-6147-4c95-b3bd-1fe8878fbcdf")
+	)
+	(wire
+		(pts
+			(xy 353.06 111.76) (xy 350.52 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "398aa5b6-8df3-4eec-99bc-c4c6ca95be25")
+	)
+	(wire
+		(pts
+			(xy 162.56 142.24) (xy 210.82 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3d43c0d9-9ad2-44d3-a89c-ff5e88ca409e")
+	)
+	(wire
+		(pts
+			(xy 129.54 104.14) (xy 129.54 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3f3dc162-b8ba-4b2e-9b75-b70ba5d229e8")
+	)
+	(wire
+		(pts
+			(xy 129.54 93.98) (xy 165.1 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "427716b2-d089-468f-bfcb-45e999168201")
+	)
+	(wire
+		(pts
+			(xy 345.44 104.14) (xy 353.06 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "43cf241e-a72a-4ae5-9c55-9d17468e1cf0")
+	)
+	(wire
+		(pts
+			(xy 215.9 127) (xy 215.9 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "43e33ee8-cf00-4314-ad53-14b6558fa525")
+	)
+	(wire
+		(pts
+			(xy 375.92 104.14) (xy 375.92 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "464d8eb5-3c21-49b5-9727-bff28df334ba")
+	)
+	(wire
+		(pts
+			(xy 302.26 121.92) (xy 312.42 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "46c6bc34-8dbf-4580-9bfd-50a9900d62a4")
+	)
+	(wire
+		(pts
+			(xy 421.64 104.14) (xy 424.18 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "47b7f953-3e5e-400f-82bc-02e672c97b3f")
+	)
+	(wire
+		(pts
+			(xy 53.34 91.44) (xy 53.34 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "48ee7c02-8875-4e74-b260-acddc14a3886")
+	)
+	(wire
+		(pts
+			(xy 142.24 116.84) (xy 142.24 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "49111369-4cc0-4812-ac3a-6d71c0af51b6")
+	)
+	(wire
+		(pts
+			(xy 215.9 167.64) (xy 281.94 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4ab96b87-512e-4493-997c-75f28130b1ed")
+	)
+	(wire
+		(pts
+			(xy 281.94 111.76) (xy 279.4 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4ade05fa-6369-4d31-a5cf-977c4dcf1b1e")
+	)
+	(wire
+		(pts
+			(xy 279.4 93.98) (xy 304.8 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4b0063df-7ca4-4183-9be7-1eccbef89d78")
+	)
+	(wire
+		(pts
+			(xy 274.32 104.14) (xy 281.94 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4ba0cfa3-9079-4af8-a03a-1e41dbc816e6")
+	)
+	(wire
+		(pts
+			(xy 167.64 121.92) (xy 167.64 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4dd5588d-eb73-435d-be66-93215e5a28ae")
+	)
+	(wire
+		(pts
+			(xy 353.06 127) (xy 353.06 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5048d7f8-7551-403c-b9d9-57435f01163f")
+	)
+	(wire
+		(pts
+			(xy 165.1 116.84) (xy 167.64 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "504be073-37e2-4367-a813-4f85b5796a10")
+	)
+	(wire
+		(pts
+			(xy 162.56 109.22) (xy 167.64 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "543e25ee-fd1f-4516-95c2-215ddf1d4866")
+	)
+	(wire
+		(pts
+			(xy 444.5 127) (xy 444.5 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "546c1aa0-aa46-4a52-94e8-2a5b3f7c0787")
+	)
+	(wire
+		(pts
+			(xy 447.04 109.22) (xy 457.2 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "54e4b4c7-3a90-4fee-8989-739f97f1bef9")
+	)
+	(wire
+		(pts
+			(xy 350.52 139.7) (xy 350.52 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "56195a35-2523-4fac-a5e8-2848664e8ef2")
+	)
+	(wire
+		(pts
+			(xy 152.4 81.28) (xy 152.4 78.74)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "564b4548-964b-4692-96d0-e7def3d04b1d")
+	)
+	(wire
+		(pts
+			(xy 353.06 121.92) (xy 353.06 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "571eae94-9694-464f-a11d-fdcbf07647bb")
+	)
+	(wire
+		(pts
+			(xy 373.38 116.84) (xy 383.54 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5bfde349-1d4d-48d1-95b3-3811e6443107")
+	)
+	(wire
+		(pts
+			(xy 91.44 116.84) (xy 91.44 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5e767738-11ff-4af8-bf3a-c7b5f3655fbd")
+	)
+	(wire
+		(pts
+			(xy 91.44 116.84) (xy 106.68 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5ec0e436-e634-41d0-ab31-0e56117d65b4")
+	)
+	(wire
+		(pts
+			(xy 457.2 111.76) (xy 454.66 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5fc2f47a-a434-47b8-a246-4bf17c5bf1c8")
+	)
+	(wire
+		(pts
+			(xy 187.96 116.84) (xy 198.12 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "61ac731d-bc9b-4928-91fd-c31a091abe4c")
+	)
+	(wire
+		(pts
+			(xy 236.22 119.38) (xy 238.76 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "63c14833-3228-48fc-8e2f-6636e72362ef")
+	)
+	(wire
+		(pts
+			(xy 279.4 116.84) (xy 281.94 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "63de3fd8-babb-4ab1-b0aa-fdf583e6e15f")
+	)
+	(wire
+		(pts
+			(xy 208.28 104.14) (xy 215.9 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "65cb6545-fcad-4963-bf18-1895cb38cac9")
+	)
+	(wire
+		(pts
+			(xy 396.24 142.24) (xy 447.04 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "65f4b889-5e65-41b9-870e-16247b46d602")
+	)
+	(wire
+		(pts
+			(xy 215.9 111.76) (xy 213.36 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "66af6f30-b775-4c6d-91e1-5c7226d7563d")
+	)
+	(wire
+		(pts
+			(xy 86.36 114.3) (xy 86.36 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "67b9af3a-1444-4eb9-a1cf-ded5a02fe0ff")
+	)
+	(wire
+		(pts
+			(xy 187.96 121.92) (xy 198.12 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "691572cb-d4f2-416b-9665-b0fe868b5dfc")
+	)
+	(wire
+		(pts
+			(xy 276.86 142.24) (xy 276.86 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6fce976f-727b-4a8f-8b9e-4dbfc3cea6e2")
+	)
+	(wire
+		(pts
+			(xy 81.28 119.38) (xy 88.9 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "70b5bff8-92f8-4c6c-a128-127e5a9a0f3b")
+	)
+	(wire
+		(pts
+			(xy 81.28 116.84) (xy 91.44 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "71b7ac44-b8ef-46bf-bce8-cbee727a8821")
+	)
+	(wire
+		(pts
+			(xy 165.1 139.7) (xy 213.36 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7295cc38-2c50-4dbb-b7c3-090916a6837c")
+	)
+	(wire
+		(pts
+			(xy 393.7 104.14) (xy 401.32 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "75214604-3197-4448-857a-3f019cf065a4")
+	)
+	(wire
+		(pts
+			(xy 373.38 111.76) (xy 383.54 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "75f37ddc-65fa-4143-af90-65e7a5d54a36")
+	)
+	(wire
+		(pts
+			(xy 190.5 104.14) (xy 190.5 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "76422593-c14d-48c4-b40e-410065afbc23")
+	)
+	(wire
+		(pts
+			(xy 137.16 114.3) (xy 137.16 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7a385b11-fcc9-4324-81c4-952f3610b5cf")
+	)
+	(wire
+		(pts
+			(xy 353.06 167.64) (xy 401.32 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7a5cc7a0-95af-46d5-828f-8b95ee765032")
+	)
+	(wire
+		(pts
+			(xy 449.58 139.7) (xy 449.58 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7b6cca1d-d4c5-4e6c-8fa9-69ad90b6a32a")
+	)
+	(wire
+		(pts
+			(xy 165.1 111.76) (xy 165.1 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7d5a957a-b3b8-443c-9a61-849bbbfa4044")
+	)
+	(wire
+		(pts
+			(xy 477.52 114.3) (xy 480.06 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7e13c790-400c-4510-92c7-98275b3a9ce6")
+	)
+	(wire
+		(pts
+			(xy 345.44 127) (xy 345.44 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7ee64642-8eb9-41dc-af51-c641b5ec1b79")
+	)
+	(wire
+		(pts
+			(xy 208.28 127) (xy 208.28 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7f72c42c-6298-4edc-a370-106444a2f584")
+	)
+	(wire
+		(pts
+			(xy 279.4 111.76) (xy 279.4 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "80c762fe-a7a9-4f3f-828b-dafe1146cd81")
+	)
+	(wire
+		(pts
+			(xy 281.94 121.92) (xy 281.94 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "81bd259f-cb45-4528-8f89-fc990ae7f447")
+	)
+	(wire
+		(pts
+			(xy 444.5 104.14) (xy 457.2 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "82069b96-831b-4961-96cb-ab4d750795f6")
+	)
+	(wire
+		(pts
+			(xy 449.58 116.84) (xy 457.2 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "824e4c7c-a0a3-4578-8a88-408cfdcc3ab6")
+	)
+	(wire
+		(pts
+			(xy 213.36 139.7) (xy 213.36 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "83008264-bf02-46b4-9f45-1bfe1ffd46e4")
+	)
+	(wire
+		(pts
+			(xy 147.32 119.38) (xy 147.32 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "83877f2d-0e5b-4c2e-86e0-7be4d03487d2")
+	)
+	(wire
+		(pts
+			(xy 480.06 93.98) (xy 480.06 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "848519f8-4369-48e9-961d-d103ef4eb4c9")
+	)
+	(wire
+		(pts
+			(xy 447.04 142.24) (xy 447.04 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "85b2fea8-a4a5-463b-8688-1f15db0a8dd7")
+	)
+	(wire
+		(pts
+			(xy 127 104.14) (xy 129.54 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "85f5c331-9ed6-4465-827c-0916acb651fe")
+	)
+	(wire
+		(pts
+			(xy 187.96 111.76) (xy 198.12 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "86129c38-67f2-4cef-92f9-d0042e164b0d")
+	)
+	(wire
+		(pts
+			(xy 55.88 160.02) (xy 53.34 160.02)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8615ac1e-fd4a-4150-8980-b1d8e1685cb2")
+	)
+	(wire
+		(pts
+			(xy 279.4 139.7) (xy 279.4 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "881fcc8c-f38c-40bc-b249-fc2d24a2a896")
+	)
+	(wire
+		(pts
+			(xy 373.38 127) (xy 393.7 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "886f89cf-7016-474c-863f-3afa9a1f27cd")
+	)
+	(wire
+		(pts
+			(xy 81.28 114.3) (xy 86.36 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "88fce2b7-3cc5-4e83-ae18-2c127da0c0ed")
+	)
+	(wire
+		(pts
+			(xy 238.76 93.98) (xy 279.4 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "89643bb1-55e9-4244-b719-5dc64dcdb911")
+	)
+	(wire
+		(pts
+			(xy 104.14 111.76) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8ad2e014-64ad-4a1b-b3a0-5579b66fd202")
+	)
+	(wire
+		(pts
+			(xy 477.52 111.76) (xy 487.68 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8c758d96-e879-48da-a71e-caffe20af9be")
+	)
+	(wire
+		(pts
+			(xy 454.66 127) (xy 457.2 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8d0500b6-8e70-4295-9c28-e2d03a512204")
+	)
+	(wire
+		(pts
+			(xy 454.66 167.64) (xy 454.66 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8da5a68e-7de0-44df-8f38-0de8f2265303")
+	)
+	(wire
+		(pts
+			(xy 210.82 142.24) (xy 210.82 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8e828c7d-6d92-475d-b19c-899e1d449f4d")
+	)
+	(wire
+		(pts
+			(xy 165.1 139.7) (xy 165.1 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8efd52dc-c66a-4e0f-8c38-d74abcebedcd")
+	)
+	(wire
+		(pts
+			(xy 480.06 104.14) (xy 477.52 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "915dfd9a-13d8-4880-aa9e-f8c91846ddb8")
+	)
+	(wire
+		(pts
+			(xy 477.52 121.92) (xy 487.68 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9186ac34-3c92-4a9b-b382-6299226db5ad")
+	)
+	(wire
+		(pts
+			(xy 398.78 111.76) (xy 398.78 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9383021b-2bf9-4d09-a447-42b355897e6b")
+	)
+	(wire
+		(pts
+			(xy 236.22 114.3) (xy 238.76 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9482474f-35b2-4811-9f20-a8f6ac5fb9b5")
+	)
+	(wire
+		(pts
+			(xy 274.32 127) (xy 274.32 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "97ca58e9-0416-4df5-832c-96bd35383f1b")
+	)
+	(wire
+		(pts
+			(xy 350.52 116.84) (xy 353.06 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9a66a020-2fe4-4db8-aec5-896f88df9ccb")
+	)
+	(wire
+		(pts
+			(xy 281.94 167.64) (xy 353.06 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a0a8715d-8c91-46ae-a3a3-b74610e7d82d")
+	)
+	(wire
+		(pts
+			(xy 393.7 127) (xy 393.7 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a0ec5a8d-b1d4-44e6-be0a-6067ce543e7e")
+	)
+	(wire
+		(pts
+			(xy 279.4 139.7) (xy 350.52 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a16bb8af-740f-4cd1-a147-df1d6d5c3e85")
+	)
+	(wire
+		(pts
+			(xy 53.34 93.98) (xy 104.14 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a57e5fe8-6946-4f9e-8393-174d2d5cd26d")
+	)
+	(wire
+		(pts
+			(xy 302.26 104.14) (xy 304.8 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a5aaac2b-cf72-4faf-95a2-2795bd20439c")
+	)
+	(wire
+		(pts
+			(xy 190.5 93.98) (xy 213.36 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a7b7523a-d4a1-4753-88a3-8a8e5d358d18")
+	)
+	(wire
+		(pts
+			(xy 421.64 121.92) (xy 431.8 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ab72adf7-34e1-4260-80c8-a34f2939a923")
+	)
+	(wire
+		(pts
+			(xy 86.36 104.14) (xy 106.68 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ac673aec-c8fd-4fb0-8fc4-056a5f0d7f9e")
+	)
+	(wire
+		(pts
+			(xy 106.68 121.92) (xy 106.68 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ae2cb904-eb2e-4e19-86a7-99fbde91db10")
+	)
+	(wire
+		(pts
+			(xy 210.82 109.22) (xy 215.9 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ae76961d-c826-4c2c-b09c-5ba5b067b723")
+	)
+	(wire
+		(pts
+			(xy 424.18 104.14) (xy 424.18 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "afc4e4d6-2126-47cc-825d-9b564534a888")
+	)
+	(wire
+		(pts
+			(xy 236.22 111.76) (xy 246.38 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b0c674ff-4d7a-4d30-8a26-2896a138a06c")
+	)
+	(wire
+		(pts
+			(xy 167.64 127) (xy 167.64 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b21ad00e-11d2-4f14-aaaf-0bbe1edc8ebf")
+	)
+	(wire
+		(pts
+			(xy 424.18 93.98) (xy 454.66 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b2e1e95b-1602-48bb-a635-a97cd813a02e")
+	)
+	(wire
+		(pts
+			(xy 104.14 93.98) (xy 129.54 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b3ae91b9-d076-4b45-b926-9825582859bc")
+	)
+	(wire
+		(pts
+			(xy 347.98 142.24) (xy 396.24 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b6eb503c-66f2-4444-a08c-ea7318ec1d9b")
+	)
+	(wire
+		(pts
+			(xy 137.16 81.28) (xy 137.16 73.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b908928c-af4a-4f99-a5c7-d0ce2756d2f2")
+	)
+	(wire
+		(pts
+			(xy 477.52 124.46) (xy 480.06 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b99e403a-9664-4cc4-8304-f4a0b971989a")
+	)
+	(wire
+		(pts
+			(xy 398.78 139.7) (xy 449.58 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ba67f32c-47cd-4dfa-b60a-83078963096d")
+	)
+	(wire
+		(pts
+			(xy 347.98 142.24) (xy 347.98 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ba68d214-5ca0-4749-b131-f84b35341937")
+	)
+	(wire
+		(pts
+			(xy 147.32 81.28) (xy 147.32 73.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ba906097-36d9-4fe9-8e43-db5a4bc91af7")
+	)
+	(wire
+		(pts
+			(xy 53.34 167.64) (xy 106.68 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "bd0cfbf8-c0c8-4ed5-a262-62114e1abcdd")
+	)
+	(wire
+		(pts
+			(xy 281.94 127) (xy 281.94 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "be2b1075-d84d-4a16-9e65-e8018253afb3")
+	)
+	(wire
+		(pts
+			(xy 213.36 111.76) (xy 213.36 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "beca394e-e023-42ce-919c-8a0b75f5a05b")
+	)
+	(wire
+		(pts
+			(xy 127 111.76) (xy 132.08 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c36eb746-ed12-4528-bb78-3e656bbfee35")
+	)
+	(wire
+		(pts
+			(xy 373.38 104.14) (xy 375.92 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c3a23aad-b395-4daf-ae0f-62ca20ba34bc")
+	)
+	(wire
+		(pts
+			(xy 106.68 111.76) (xy 104.14 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c546a88d-6ffd-4e5c-8316-3ce55f488f6e")
+	)
+	(wire
+		(pts
+			(xy 88.9 119.38) (xy 88.9 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c55853fb-4148-45ea-8836-cfa7432a7397")
+	)
+	(wire
+		(pts
+			(xy 302.26 124.46) (xy 304.8 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c655e0e3-13ef-4e4b-99ad-6d29a788c8e7")
+	)
+	(wire
+		(pts
+			(xy 350.52 139.7) (xy 398.78 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c75c351e-193e-478d-8601-c082206d21f6")
+	)
+	(wire
+		(pts
+			(xy 236.22 127) (xy 274.32 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c811c554-43ed-4644-87ce-9bf56cde6348")
+	)
+	(wire
+		(pts
+			(xy 401.32 127) (xy 401.32 167.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c9021dbf-fd1f-43f6-b2c0-5665cf7a4efb")
+	)
+	(wire
+		(pts
+			(xy 421.64 119.38) (xy 424.18 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ca79dd9d-81e8-41de-90bb-34b953e68caa")
+	)
+	(wire
+		(pts
+			(xy 53.34 129.54) (xy 53.34 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cb04718f-e374-4543-85a2-fe94f97373e2")
+	)
+	(wire
+		(pts
+			(xy 454.66 93.98) (xy 480.06 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ce17d6fc-5be0-43ac-9aa0-54b9ca2f6011")
+	)
+	(wire
+		(pts
+			(xy 373.38 119.38) (xy 375.92 119.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ce4e4020-a656-4e60-8f46-d7578a4ec4a3")
+	)
+	(wire
+		(pts
+			(xy 373.38 124.46) (xy 375.92 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ce87ed79-7788-4417-94ab-c852b3d2fc66")
+	)
+	(wire
+		(pts
+			(xy 162.56 142.24) (xy 162.56 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cfae997e-81df-4f5f-ad06-5dbb2d206ef2")
+	)
+	(wire
+		(pts
+			(xy 398.78 116.84) (xy 401.32 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d0209809-35ac-4c4d-814c-8bd315bac1da")
+	)
+	(wire
+		(pts
+			(xy 373.38 121.92) (xy 383.54 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d14d8fdf-1f9a-46fb-95e3-6c3a55682442")
+	)
+	(wire
+		(pts
+			(xy 238.76 104.14) (xy 238.76 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d4a44ba2-e390-49c8-93d9-e699ee4d2ab0")
+	)
+	(wire
+		(pts
+			(xy 213.36 116.84) (xy 215.9 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d62b0721-8744-4e0b-bf11-6398025e2678")
+	)
+	(wire
+		(pts
+			(xy 167.64 111.76) (xy 165.1 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d6e2c8e1-6b43-41e0-abd2-d2c220e08644")
+	)
+	(wire
+		(pts
+			(xy 236.22 116.84) (xy 246.38 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d8c2e07a-514b-4543-a30a-92949cc14dd9")
+	)
+	(wire
+		(pts
+			(xy 157.48 124.46) (xy 157.48 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "db1d99f9-0f45-4e61-8bd6-adbfd5dbf488")
+	)
+	(wire
+		(pts
+			(xy 421.64 124.46) (xy 424.18 124.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "dbae7e2f-b158-4b8c-80c2-b1719cac70fc")
+	)
+	(wire
+		(pts
+			(xy 213.36 93.98) (xy 238.76 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "dc05c6d6-3f1b-4d39-977b-6ba8b20ceac3")
+	)
+	(wire
+		(pts
+			(xy 421.64 127) (xy 444.5 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "de26cfd4-4d4b-4ff3-a54c-17967bab3f22")
+	)
+	(wire
+		(pts
+			(xy 304.8 93.98) (xy 350.52 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "de9df874-6f13-43e0-bab6-aebbb9c683de")
+	)
+	(wire
+		(pts
+			(xy 398.78 93.98) (xy 424.18 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "decf3363-2559-45c3-8670-fc718e1517f1")
+	)
+	(wire
+		(pts
+			(xy 350.52 93.98) (xy 375.92 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e12dbeca-9f6a-4769-b5ec-5bbf6f6b8e85")
+	)
+	(wire
+		(pts
+			(xy 127 116.84) (xy 142.24 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e223e289-1082-493f-9b36-ce0043b50e42")
+	)
+	(wire
+		(pts
+			(xy 401.32 111.76) (xy 398.78 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e2ae5b3e-8e43-493c-aca3-c51b70699896")
+	)
+	(wire
+		(pts
+			(xy 88.9 109.22) (xy 106.68 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e3762461-012f-4197-acda-558a885ef12c")
+	)
+	(wire
+		(pts
+			(xy 88.9 119.38) (xy 88.9 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e3b83d02-1acb-4e4a-910b-d028e934d495")
+	)
+	(wire
+		(pts
+			(xy 210.82 142.24) (xy 276.86 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e3c76233-4d9a-4a79-bbac-88ff6c886f7d")
+	)
+	(wire
+		(pts
+			(xy 302.26 111.76) (xy 312.42 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e412f1e0-76a6-4263-a9bb-ae39dc681cb9")
+	)
+	(wire
+		(pts
+			(xy 127 114.3) (xy 137.16 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e499663a-6580-45b6-9313-faa73c367bb8")
+	)
+	(wire
+		(pts
+			(xy 160.02 127) (xy 160.02 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e4d46f8c-7d65-4e05-9674-f35ea3e6de3a")
+	)
+	(wire
+		(pts
+			(xy 302.26 127) (xy 345.44 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e56cf57f-ef56-4d57-b87b-75c54bb1985e")
+	)
+	(wire
+		(pts
+			(xy 187.96 104.14) (xy 190.5 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e6961440-8ef1-4531-b00c-d53a8029445d")
+	)
+	(wire
+		(pts
+			(xy 142.24 81.28) (xy 142.24 78.74)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "eaab0ed6-46c6-4fd0-b37a-ab426940c023")
+	)
+	(wire
+		(pts
+			(xy 396.24 142.24) (xy 396.24 109.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ece56e4f-e52f-4280-92c5-41583ae40b93")
+	)
+	(wire
+		(pts
+			(xy 454.66 111.76) (xy 454.66 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ede3b7af-d882-4c34-9871-51389987d425")
+	)
+	(wire
+		(pts
+			(xy 398.78 139.7) (xy 398.78 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ef16699f-8f24-47cb-a221-6b472c86b8e6")
+	)
+	(wire
+		(pts
+			(xy 236.22 104.14) (xy 238.76 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f011c791-5d28-4673-8478-689c8de45bbe")
+	)
+	(wire
+		(pts
+			(xy 302.26 116.84) (xy 312.42 116.84)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f3b1657f-0c90-42b0-939d-cbb11cd707b1")
+	)
+	(wire
+		(pts
+			(xy 127 121.92) (xy 152.4 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f5868d53-b4af-4a0a-9edc-6f3bdd8238e4")
+	)
+	(wire
+		(pts
+			(xy 373.38 114.3) (xy 375.92 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f97ea658-1892-436f-b937-bcceff274d85")
+	)
+	(wire
+		(pts
+			(xy 350.52 111.76) (xy 350.52 93.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f9dafa8d-089d-417e-b89f-aa89742b24eb")
+	)
+	(wire
+		(pts
+			(xy 160.02 104.14) (xy 167.64 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fa2e6607-d250-409a-9c2e-b94a39122347")
+	)
+	(wire
+		(pts
+			(xy 127 127) (xy 160.02 127)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fe5c3bf3-18ce-4ef6-aa49-353b77c8cd8a")
+	)
+	(wire
+		(pts
+			(xy 157.48 81.28) (xy 157.48 73.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ffb7ea61-7a67-42af-b259-7ae8a4c43466")
+	)
+	(label "OVERFLOW2"
+		(at 187.96 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "01da104f-2328-40d2-b7b4-66d0a256e532")
+	)
+	(label "OVERFLOW6"
+		(at 421.64 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "040df040-3a74-415b-9266-69324ecfe47b")
+	)
+	(label "VCC(+5V)"
+		(at 78.74 93.98 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "39f3173f-b6a1-4c83-bafc-e806c9a21e86")
+	)
+	(label "OVERFLOW"
+		(at 86.36 109.22 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "5edc7958-d60e-4367-a8f3-ae13234f3410")
+	)
+	(label "CLOCK"
+		(at 88.9 114.3 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ea6c69a-ad0a-4882-b73c-7bc65bfec979")
+	)
+	(label "OVERFLOW1"
+		(at 143.51 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "a61bc13a-4c8a-441e-91fd-1c2d5feba434")
+	)
+	(label "GND"
+		(at 80.01 167.64 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "aefc3483-7d5e-4de3-b780-4226b213582e")
+	)
+	(label "OVERFLOW5"
+		(at 373.38 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba5b8457-8b23-4743-9964-b0435be166cc")
+	)
+	(label "OVERFLOW4"
+		(at 323.85 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "d68d6326-6a6f-4414-8928-261d4043eaa4")
+	)
+	(label "OVERFLOW3"
+		(at 255.27 127 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "e21b2a2e-acad-4eec-887d-ee00bb0a4884")
+	)
+	(label "LATCH"
+		(at 91.44 116.84 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "f282da63-e41c-4f18-9c6f-21072d23144b")
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 434.34 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03312ba7-259e-4f40-aa53-371b24908c3c")
+		(property "Reference" "R5_5"
+			(at 437.134 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 437.134 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 434.34 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "ab98e6ad-d902-4790-9468-8c2c3e9f39dc")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 157.48 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09a57b0e-bfc1-492f-9ad1-69b267220332")
+		(property "Reference" "R6"
+			(at 155.956 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 159.004 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 157.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$1"
+			(uuid "ab36cd72-ea16-4cc8-aa10-14706d79d3cd")
+		)
+		(pin "P$2"
+			(uuid "17efb4ec-959a-4205-8bc2-2593b54416e0")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 48.26 167.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a38a3dc-0219-49dd-abeb-72c06c1ef4ba")
+		(property "Reference" "GND0"
+			(at 45.466 168.2242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 45.466 165.1762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 48.26 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "d1e2f416-97d1-472d-bd54-1048868c1c99")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "GND0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 426.72 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b1fdc3e-b9a0-49ed-96bf-d4cd52638856")
+		(property "Reference" "R5_4"
+			(at 429.514 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 429.514 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 426.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 426.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "6559d91e-c880-490b-a3bb-06b8a2e72cf0")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 490.22 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d69b4b5-ecbf-4b64-bc23-f9dfab5f2568")
+		(property "Reference" "R6_1"
+			(at 493.014 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 493.014 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 490.22 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "f301bdbb-bd62-40a1-9992-e0aa2ffaa4c7")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-HOLE3.2")
+		(at 236.22 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21afcd5c-a161-4093-946f-ce1558a3af93")
+		(property "Reference" "H3"
+			(at 238.252 37.5158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-HOLE3.2"
+			(at 238.252 40.5638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:3,2"
+			(at 236.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 408.94 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26a51603-e2e1-4634-a42a-a723e1009f90")
+		(property "Reference" "U6"
+			(at 403.86 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 403.86 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 408.94 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 408.94 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 408.94 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a5005d76-1812-4e26-927f-56bd4c0f6fc2")
+		)
+		(pin "15"
+			(uuid "c58ef8b4-1340-47d0-9dc7-92b46a444335")
+		)
+		(pin "11"
+			(uuid "aef5ae18-da1b-4d85-b463-ae3c759ce086")
+		)
+		(pin "4"
+			(uuid "692e25ef-e057-4300-adc5-8a7973e635af")
+		)
+		(pin "3"
+			(uuid "0baaf79b-c87d-4c95-83d2-f2f720f36f2a")
+		)
+		(pin "9"
+			(uuid "62a6ccac-8b05-49d1-80c3-61964d4ae032")
+		)
+		(pin "6"
+			(uuid "f2fb081e-844d-41ae-b3ad-081a2c54d475")
+		)
+		(pin "10"
+			(uuid "8d332c35-536d-4bea-a963-ea32aa5e332a")
+		)
+		(pin "13"
+			(uuid "48d43b91-d4bb-4f5f-a97e-de2fc37f8817")
+		)
+		(pin "2"
+			(uuid "f353c1fc-8427-44ab-91ee-6d4535f74396")
+		)
+		(pin "12"
+			(uuid "3ff6d028-e5ef-43c6-8501-62f9aa46a7bc")
+		)
+		(pin "1"
+			(uuid "dd4e2618-1693-4279-ab84-a4eb8b8c10d8")
+		)
+		(pin "5"
+			(uuid "d2f7f4ac-b4c9-4c1b-9140-1b205f656791")
+		)
+		(pin "16"
+			(uuid "b4101381-f185-4418-91dd-542e2a750588")
+		)
+		(pin "7"
+			(uuid "8de38075-5adf-4cec-ba03-09073015eeb0")
+		)
+		(pin "14"
+			(uuid "83fb8965-ec11-4408-95ec-46ddfe2aa3e7")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 241.3 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f8a88d8-01f2-4bed-9217-ce83ccbef97c")
+		(property "Reference" "R2_4"
+			(at 244.094 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 244.094 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "55ee93f9-a1b8-4cf3-9482-a9fc5e059a95")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 147.32 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "382d8976-1637-4a7c-8c8a-6fcd910e342f")
+		(property "Reference" "L4"
+			(at 146.7358 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 149.7838 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "72c3a59d-a08a-4c7c-8d70-908bcfa72935")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 152.4 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d740b32-7d64-4e0b-82ab-321848273474")
+		(property "Reference" "L5"
+			(at 151.8158 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 154.8638 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "9e5f2c96-e201-4744-adb3-607ab0029a66")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 157.48 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40075113-ebff-4225-b28c-fcd263061ef1")
+		(property "Reference" "L6"
+			(at 156.8958 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 159.9438 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "bd37a4c0-0734-41ab-b52a-942216a8c1e9")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 248.92 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "451e65ad-3727-4b31-9c81-09ae8e043e4b")
+		(property "Reference" "R2_1"
+			(at 251.714 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 251.714 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 248.92 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "e734203a-be39-4fb7-ba1e-c498c683af4c")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 200.66 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "494c62a7-227e-4042-b61c-87f7593de2c5")
+		(property "Reference" "R1_3"
+			(at 203.454 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 203.454 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "fb105deb-0d77-4dd2-92cb-17aff60e3026")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 378.46 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bddaf09-20f7-4794-b872-b48f3c5687c3")
+		(property "Reference" "R4_6"
+			(at 381.254 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 381.254 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 378.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 378.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "2d26754c-7def-49af-bbcc-41f1f9cab72e")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 132.08 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ed2744d-ba7c-4908-8ddd-5dc45c402a7e")
+		(property "Reference" "L1"
+			(at 131.4958 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 134.5438 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 132.08 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "42db052d-075c-442c-8d6c-ba1641f9bdfc")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 426.72 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52d1e661-6982-4b5c-b2fa-7d71c38dd53f")
+		(property "Reference" "R5_2"
+			(at 429.514 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 429.514 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 426.72 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 426.72 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "a2ec5be8-787b-4fae-936b-3e35e84b0f56")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 248.92 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "556c3e7a-e1a7-4ef5-805f-b1da44e9eddf")
+		(property "Reference" "R2_3"
+			(at 251.714 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 251.714 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 248.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "f3f993bd-d8c1-4d15-8d74-5599d7c7ae61")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 434.34 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57da4a24-fa77-41d0-bf86-fde4c38d8784")
+		(property "Reference" "R5_1"
+			(at 437.134 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 437.134 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 434.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "5ef3206a-df9f-4e90-abbb-7a19b9cbee6e")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 314.96 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5aea97fe-bde6-4a69-955c-57a55d575824")
+		(property "Reference" "R3_1"
+			(at 317.754 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 317.754 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 314.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "8dba6de2-d13d-4793-add0-2ec0e6fef870")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 314.96 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65d55e83-6f2d-46dd-ad3c-475e780eea1d")
+		(property "Reference" "R3_5"
+			(at 317.754 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 317.754 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "a881737e-77bc-44f8-b1c2-72fe32da0906")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 193.04 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d99baca-d695-4b60-87fa-7126dc70eaf8")
+		(property "Reference" "R1_2"
+			(at 195.834 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 195.834 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "9dc4f29a-cb3f-4ac4-bacd-67a36f644813")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 241.3 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dcce8c8-4b94-4461-ad27-c395738427ae")
+		(property "Reference" "R2_2"
+			(at 244.094 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 244.094 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 241.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "e38bb73a-6041-4fb2-938a-446d24ad40a0")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 114.3 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6eb31a43-a327-4465-bc7a-14afc80dc51e")
+		(property "Reference" "U1"
+			(at 109.22 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 109.22 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5757cb00-8817-42e9-8276-760d533f7f19")
+		)
+		(pin "14"
+			(uuid "e86dbaf8-4c48-40a7-8a8a-23ec6b5800c0")
+		)
+		(pin "10"
+			(uuid "f8608bdb-0317-445e-82e4-412cfd4eaead")
+		)
+		(pin "5"
+			(uuid "a9d0d50c-48e3-4ca7-b7a2-1fb3f4f678ca")
+		)
+		(pin "15"
+			(uuid "a8d02433-fcb9-4682-b323-4911f6fd8e18")
+		)
+		(pin "2"
+			(uuid "26274206-7c85-4638-97b6-85b2d1cc9282")
+		)
+		(pin "8"
+			(uuid "79937143-e287-4dc2-ade2-318553450aa7")
+		)
+		(pin "12"
+			(uuid "60133d59-154e-4171-a315-2c81b5ff7122")
+		)
+		(pin "4"
+			(uuid "20edeaee-5d2b-4db1-a7b2-db7c57c4a1c0")
+		)
+		(pin "3"
+			(uuid "285186c1-8bce-4498-80f4-6959d6a25f36")
+		)
+		(pin "7"
+			(uuid "de75aa01-5328-40f1-8885-ddb0f0a97340")
+		)
+		(pin "9"
+			(uuid "9c1276a9-af34-49a8-b430-2590ad8cf713")
+		)
+		(pin "11"
+			(uuid "d32f98cb-cbcb-4678-b6e0-32a5b6c6d481")
+		)
+		(pin "13"
+			(uuid "98522b35-2bc1-42e5-aad4-2b09bab64306")
+		)
+		(pin "16"
+			(uuid "cfa35567-7ca5-40a7-91e8-f6d73bdef89b")
+		)
+		(pin "6"
+			(uuid "b048ff7f-e323-4206-8af1-b58b4aef160d")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 426.72 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f53fec8-505d-4252-8b37-669a25c6e8c1")
+		(property "Reference" "R5_6"
+			(at 429.514 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 429.514 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 426.72 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 426.72 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "3d280587-8053-4dbd-9224-c4b1526fe326")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-HOLE3.2")
+		(at 223.52 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74c05e23-ed54-4ad6-a95c-e29ba60b9e98")
+		(property "Reference" "H2"
+			(at 225.552 37.5158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-HOLE3.2"
+			(at 225.552 40.5638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:3,2"
+			(at 223.52 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 386.08 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7954604f-e903-40a3-a189-5ce7195a63b1")
+		(property "Reference" "R4_3"
+			(at 388.874 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 388.874 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 386.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "a3893542-2fdc-4fa6-9304-f7f138aa8631")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 53.34 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7aa27202-76ef-47a6-95b6-cd2afec685c5")
+		(property "Reference" "VCC0"
+			(at 52.7558 86.106 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 55.8038 86.106 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "3ea4c2ac-d367-4448-ac30-2f9a6e853d73")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "VCC0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 378.46 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82f5ab9c-a62c-4594-9579-f8e6328cd739")
+		(property "Reference" "R4_4"
+			(at 381.254 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 381.254 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 378.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 378.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "55a9b805-0ca1-47cc-82ab-b46fb0c1479a")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 482.6 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89601a00-7a1b-4fbb-895e-55fe682918a0")
+		(property "Reference" "R6_6"
+			(at 485.394 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 485.394 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 482.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "79c608a2-353b-46fa-9fde-c2b3ed8a2d24")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:ARDUINO_UNO_R3")
+		(at 68.58 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ca0da42-51d5-4ea3-80c9-31ac0f5bb8bc")
+		(property "Reference" "B1"
+			(at 58.928 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "ARDUINO_UNO_R3"
+			(at 58.42 162.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:ARDUINO_R3"
+			(at 68.58 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "VCC"
+			(uuid "008f079c-af56-4ed4-9bf2-577d44b1e9e0")
+		)
+		(pin "SCK"
+			(uuid "207d2f60-5a8d-4c54-a115-a706158d0fb8")
+		)
+		(pin "SDA"
+			(uuid "f636086c-2d81-4074-ad45-cef393b43215")
+		)
+		(pin "VIN"
+			(uuid "3563f5ab-4779-4a44-96e8-bbf13c2866c1")
+		)
+		(pin "RESET@2"
+			(uuid "24425227-9a13-4137-977c-f6f0477642cc")
+		)
+		(pin "GND@4"
+			(uuid "d1784c35-79b8-4211-9889-0c3cd5265187")
+		)
+		(pin "MISO"
+			(uuid "629dd642-d814-4dd2-94b9-071f93542e2d")
+		)
+		(pin "IOREF"
+			(uuid "15c7f215-7d77-4c4e-bf65-523a9e30649f")
+		)
+		(pin "MOSI"
+			(uuid "9142583c-286a-479c-98ff-98af3822e903")
+		)
+		(pin "RESET@1"
+			(uuid "9ac3e346-9e48-4b4f-9b1b-1e56e2cc5fe6")
+		)
+		(pin "SCL"
+			(uuid "280906ec-8914-4ee8-bbde-66a0a814020e")
+		)
+		(pin "GND@3"
+			(uuid "b4d35d4c-31b0-470b-804e-a60ad5849a16")
+		)
+		(pin "A3"
+			(uuid "58d56d8d-ccea-49f6-8775-ba9600cc2f15")
+		)
+		(pin "A4"
+			(uuid "bec27726-361d-4eb9-af95-9e28ef69f1be")
+		)
+		(pin "5V"
+			(uuid "25f7aeb0-20c6-4a1a-9338-94409af265c0")
+		)
+		(pin "A0"
+			(uuid "105ab09e-76ad-4c23-97e2-bcfde9facce2")
+		)
+		(pin "A1"
+			(uuid "df5ea524-65d7-4635-83dd-e296dd7e4693")
+		)
+		(pin "3.3V"
+			(uuid "d4327382-ca33-46f0-bb85-7bc84bf1d1da")
+		)
+		(pin "A2"
+			(uuid "79b24c6a-b848-436f-94bc-8629ba545339")
+		)
+		(pin "AREF"
+			(uuid "58dda5b7-e5cc-4243-b26d-7eb00fd802ae")
+		)
+		(pin "D1"
+			(uuid "b58bc0db-0bc7-4627-9f35-3e7ca02d8932")
+		)
+		(pin "D0"
+			(uuid "78666bd9-2d08-4f63-855d-52282d94fc0a")
+		)
+		(pin "D4"
+			(uuid "5651145a-d15e-4dc2-957b-8114fc41ff64")
+		)
+		(pin "D6"
+			(uuid "6dd58441-67f8-4c12-92ec-499b47f69a18")
+		)
+		(pin "D7"
+			(uuid "f8d83bf1-d757-4505-b923-acd7dd907141")
+		)
+		(pin "D3"
+			(uuid "de693812-ed10-4b74-a2ee-192758e3bba6")
+		)
+		(pin "D8"
+			(uuid "0e6ae384-6ae1-40d8-acc2-61e1b97266a9")
+		)
+		(pin "D11"
+			(uuid "128afd00-9cc7-4c37-8a4a-eef5cb5c1856")
+		)
+		(pin "D12"
+			(uuid "169f0e07-7efb-4e8b-98eb-f3479df462a4")
+		)
+		(pin "D13"
+			(uuid "380866e8-17e9-43b0-b441-3cb02705ec24")
+		)
+		(pin "GND@1"
+			(uuid "e151d7d5-c1a8-4af0-b8e1-1f96c9475819")
+		)
+		(pin "GND@2"
+			(uuid "fb6c766b-de87-4f61-b819-c729754bcfd9")
+		)
+		(pin "D5"
+			(uuid "e539e7a9-a2f2-41a3-8256-5d18e556ae3a")
+		)
+		(pin "A5"
+			(uuid "bf209710-a265-4ea8-b6d0-6fbb9723f758")
+		)
+		(pin "D10"
+			(uuid "62cafac5-d071-4d53-88c8-2dc358a9188e")
+		)
+		(pin "D9"
+			(uuid "e6f992fc-506d-44a3-8cbf-d77871664002")
+		)
+		(pin "D2"
+			(uuid "a05235b5-e3ba-4bf1-8fe6-e7d782465e35")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 490.22 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f6cb860-2014-4d26-a158-e1aa65e8a509")
+		(property "Reference" "R6_5"
+			(at 493.014 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 493.014 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 490.22 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "2b35fe27-5fbc-4503-bb97-86c0dd6e0d73")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 248.92 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92aca5dc-41c0-45f2-b0bf-9854d6b5cd20")
+		(property "Reference" "R2_5"
+			(at 251.714 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 251.714 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 248.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "123bde7f-ebb0-4e4e-9500-2b9ba32cb0a1")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 137.16 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fe0f090-f917-43cc-8cfe-864ab101b9ef")
+		(property "Reference" "L2"
+			(at 136.5758 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 139.6238 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "5c559c58-8795-4bdc-a0ce-85471a6c02d7")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 241.3 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a46d4627-3b81-444b-95bc-f0637a968369")
+		(property "Reference" "R2_6"
+			(at 244.094 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 244.094 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 241.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "324aad73-4a5f-453e-b42e-a1cc10b0b290")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 307.34 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9a3b088-b103-4e4d-ac83-401694327f60")
+		(property "Reference" "R3_2"
+			(at 310.134 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 310.134 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 307.34 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "a6682f7a-3234-43c3-8e92-512c7f19b329")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 482.6 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "acd6aa47-2e35-4e01-a0ea-13c34515bb93")
+		(property "Reference" "R6_2"
+			(at 485.394 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 485.394 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 482.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "41f2b1cb-fcd6-4976-a880-4ffa932bde05")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 434.34 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b15b473a-adb8-4f57-bf51-6c3232abea7e")
+		(property "Reference" "R5_3"
+			(at 437.134 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 437.134 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 434.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 434.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "3655629d-99b9-4cec-9def-4a1fe0ef2bd8")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 490.22 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6d6d096-51e1-46c8-b92b-30577adfb874")
+		(property "Reference" "R6_3"
+			(at 493.014 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 493.014 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 490.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "40d946c8-1996-4846-990c-54014e354f17")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 223.52 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b78dbb14-b4f2-4ccb-9efd-2959aef5fe3e")
+		(property "Reference" "U3"
+			(at 218.44 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 218.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 223.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "73a64c66-3e9f-4cf3-ab92-9dd6b0b5432f")
+		)
+		(pin "7"
+			(uuid "0216f487-e48a-44d4-ae1d-faf4a922fdb6")
+		)
+		(pin "9"
+			(uuid "3e86836d-c6b9-4098-92c9-acd831f1f6e4")
+		)
+		(pin "11"
+			(uuid "e8a80903-a62c-4ac4-9609-16c858011113")
+		)
+		(pin "12"
+			(uuid "b10f47a8-f0d3-4dfa-89b2-9930cfd73c40")
+		)
+		(pin "13"
+			(uuid "28d0acc8-2548-454a-ac66-38a2f7e669bb")
+		)
+		(pin "14"
+			(uuid "b95a64f2-07fa-4954-a9f6-b1e59285758b")
+		)
+		(pin "2"
+			(uuid "b90e4a4f-8229-4152-bf66-453ba7b3e13d")
+		)
+		(pin "1"
+			(uuid "92e30198-9fef-4cb6-8b91-6eeb569dfedd")
+		)
+		(pin "3"
+			(uuid "6f8f1b25-9354-4036-9e08-0614399d34bb")
+		)
+		(pin "4"
+			(uuid "f82380d3-32c7-4c20-835a-33a1135098b0")
+		)
+		(pin "6"
+			(uuid "d1e78a78-90fb-43ea-bb10-031dd7380c34")
+		)
+		(pin "8"
+			(uuid "99585144-7a85-4455-b309-e431d46e91b3")
+		)
+		(pin "10"
+			(uuid "ffd47559-6bda-47bb-b81b-18b2305a1086")
+		)
+		(pin "16"
+			(uuid "9488546b-571d-4dbc-8a84-b6a538c13da9")
+		)
+		(pin "15"
+			(uuid "735faf60-73ca-4fe9-807d-a761257dbfd8")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 289.56 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9ed44a1-7f66-4c5d-8080-e7aa791606ba")
+		(property "Reference" "U4"
+			(at 284.48 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 284.48 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 289.56 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 289.56 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "16"
+			(uuid "439163d1-a1f6-4c87-bc1a-20ffa7a7ddc8")
+		)
+		(pin "1"
+			(uuid "8a6ae401-dec9-4118-bae5-cd3e01cc279c")
+		)
+		(pin "2"
+			(uuid "04ec383b-d492-4f4d-a320-f90caf453b28")
+		)
+		(pin "3"
+			(uuid "3540ed2c-4082-45d9-ad5f-60fd78a24279")
+		)
+		(pin "4"
+			(uuid "0657beee-98f5-4b10-8e24-1c1b7b80b9c7")
+		)
+		(pin "7"
+			(uuid "6a826634-eb31-4646-af31-85dda6aafeb3")
+		)
+		(pin "8"
+			(uuid "6e5ac68b-0fbb-4b7f-b4be-14513bc77ac2")
+		)
+		(pin "9"
+			(uuid "0d9bddde-b142-4ba6-964a-6b41129eca9f")
+		)
+		(pin "10"
+			(uuid "9f8ac946-0b2c-4147-8b6a-41e27b145011")
+		)
+		(pin "11"
+			(uuid "2deb3dd1-2810-45d2-ba73-eec664c9ae9c")
+		)
+		(pin "5"
+			(uuid "29b1ffb9-2611-4c7c-8a71-caaa4c415d7b")
+		)
+		(pin "12"
+			(uuid "f2b35f08-1aad-4da5-9642-da6fed93154a")
+		)
+		(pin "14"
+			(uuid "55994d76-c776-46e1-9329-eb72dfe74658")
+		)
+		(pin "13"
+			(uuid "9bb2842f-8846-4427-8236-60624da1641e")
+		)
+		(pin "15"
+			(uuid "acce960b-e503-49b9-a956-9c7984856893")
+		)
+		(pin "6"
+			(uuid "be20c75d-8777-4256-8560-fcebe8ce495b")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 386.08 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bac64d45-4119-431c-a1aa-674c8ca91cb9")
+		(property "Reference" "R4_1"
+			(at 388.874 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 388.874 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "1a10d029-8c73-4cb5-94e6-aa1e4f0b6c93")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 314.96 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c694792b-4ac8-4ebc-b4d2-5d72021e515f")
+		(property "Reference" "R3_3"
+			(at 317.754 116.2558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 317.754 119.3038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 314.96 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "b179f79c-3275-44f5-8f54-b0980940934c")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 360.68 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cda71941-d5d0-4ded-8853-d450d935e6ce")
+		(property "Reference" "U5"
+			(at 355.6 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 355.6 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 360.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "597d26e5-3284-40d5-bd0e-17f6361ff029")
+		)
+		(pin "7"
+			(uuid "7a517592-8214-43f5-82d5-93b95fe1aa0a")
+		)
+		(pin "9"
+			(uuid "96e2116e-3fbd-4428-aede-7b7223cbd8ac")
+		)
+		(pin "3"
+			(uuid "4c07614b-4212-4a78-8b81-11d7030766d2")
+		)
+		(pin "13"
+			(uuid "72c3f000-70d4-4bad-b686-787fe5f7eddd")
+		)
+		(pin "15"
+			(uuid "707078ae-f03c-4d6c-8849-e4eeebd0afc7")
+		)
+		(pin "1"
+			(uuid "b2bebe33-50b4-4ccd-8a76-9bd461ed4e37")
+		)
+		(pin "4"
+			(uuid "2ae8c3ea-9028-426c-a55b-9d4c4b2bf11b")
+		)
+		(pin "2"
+			(uuid "9ae8518c-5627-4c94-a485-b9db9229e1e2")
+		)
+		(pin "6"
+			(uuid "1ac4666d-e96b-4ed5-a43f-67a194ab0a17")
+		)
+		(pin "8"
+			(uuid "458dac1b-f47a-42fb-998c-93910f15d1a0")
+		)
+		(pin "10"
+			(uuid "8faee25d-9787-4aaa-aacc-3d44cf25809b")
+		)
+		(pin "11"
+			(uuid "34ff378a-d6b3-45c2-8022-93041f03d71e")
+		)
+		(pin "12"
+			(uuid "edc56226-18f9-4d57-8ca2-ea113ee00da8")
+		)
+		(pin "14"
+			(uuid "e039d97f-81ee-43dd-9260-7457c4fc8cf2")
+		)
+		(pin "16"
+			(uuid "ddae1ae0-5346-464d-8b5a-9f70e49f0c56")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 464.82 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d01bb859-5cb4-427a-9c21-7628868a857d")
+		(property "Reference" "U7"
+			(at 459.74 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 459.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 464.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 464.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 464.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "b0636625-81e8-4f18-97cf-7e649352bbdd")
+		)
+		(pin "11"
+			(uuid "7e9aee4b-886a-4340-8cac-598c14d2a558")
+		)
+		(pin "13"
+			(uuid "9ccd7cb5-75dc-40bd-acfc-3748e3ff3330")
+		)
+		(pin "9"
+			(uuid "79d0eac5-9abe-4467-9f70-c3f62195773f")
+		)
+		(pin "10"
+			(uuid "96c09247-e52d-490e-aa2c-1e7e0fd65143")
+		)
+		(pin "12"
+			(uuid "148c42ad-468e-41b3-84a6-4f49faa6529b")
+		)
+		(pin "14"
+			(uuid "c8b89903-daf3-490c-b720-db833f46bf66")
+		)
+		(pin "15"
+			(uuid "7edfe53f-138f-43a3-81f9-60f82f17ec8a")
+		)
+		(pin "16"
+			(uuid "a92563db-6f39-45a9-b88d-a4df1f514dd3")
+		)
+		(pin "7"
+			(uuid "8b18e336-13bf-4a1f-af78-5f4635fc6bbe")
+		)
+		(pin "1"
+			(uuid "02587b15-6f9a-452c-bcce-7eddc62e4d7a")
+		)
+		(pin "2"
+			(uuid "40b53a80-6306-496a-8244-495f0e240f2d")
+		)
+		(pin "3"
+			(uuid "adf08280-5c18-4a54-81a6-d7b0849d68d5")
+		)
+		(pin "4"
+			(uuid "51885463-3fa1-447d-9ce9-e353f619553e")
+		)
+		(pin "6"
+			(uuid "bc76cad3-bd30-47b7-aa03-294a0ad95b62")
+		)
+		(pin "5"
+			(uuid "ea8471c3-923d-4f8f-9aac-83f3e3a37fc3")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 137.16 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d022cbc5-ba65-4408-86f4-bcaa94481c60")
+		(property "Reference" "R2"
+			(at 135.636 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 138.684 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$1"
+			(uuid "8a48ea07-d18b-4d8b-8d9d-1babcaabc903")
+		)
+		(pin "P$2"
+			(uuid "9982e461-8c96-4fc6-b877-620c3d99888a")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-HOLE3.2")
+		(at 251.46 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d18d3d31-6060-4b4c-8aea-8b5a5dbcdba6")
+		(property "Reference" "H4"
+			(at 253.492 37.5158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-HOLE3.2"
+			(at 253.492 40.5638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:3,2"
+			(at 251.46 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 142.24 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d505f0f7-4bca-45e2-85e5-ad5c56d6bed9")
+		(property "Reference" "R3"
+			(at 140.716 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 143.764 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 142.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$1"
+			(uuid "d924c545-c92f-4599-aa8d-dab7a375c98c")
+		)
+		(pin "P$2"
+			(uuid "0e6dc845-f2a6-4e31-bf93-0ff57796dd46")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 307.34 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6be0cf1-1a76-4932-a920-d50ea93f4390")
+		(property "Reference" "R3_4"
+			(at 310.134 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 310.134 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 307.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "9252e47d-8a5b-478c-a334-901faa8a2d43")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 200.66 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8a28c56-27cd-4ccc-bed4-1bbb4ba6f4a4")
+		(property "Reference" "R1_5"
+			(at 203.454 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 203.454 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 200.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "07adea7c-96b5-4c32-86d3-e0bd1e6e7f84")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 200.66 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df1a2339-d9fd-4f60-a374-8d9e2748d704")
+		(property "Reference" "R1_1"
+			(at 203.454 111.1758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 203.454 114.2238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 200.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "8a936f4e-5c13-4460-8071-9509bc62bba4")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 193.04 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e03f7ee1-282e-4b6f-9017-c68cf83973aa")
+		(property "Reference" "R1_6"
+			(at 195.834 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 195.834 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 193.04 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "ef348b9c-6959-453c-97b1-7c4d002caca7")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 193.04 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e06be779-a0eb-4e21-9d1b-8f6ce78437a7")
+		(property "Reference" "R1_4"
+			(at 195.834 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 195.834 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 193.04 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "7c23fe10-525f-4b62-835b-72a9d5f365be")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 386.08 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0d09719-cdb3-4017-845b-4b7350ca57cb")
+		(property "Reference" "R4_5"
+			(at 388.874 121.3358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 388.874 124.3838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 386.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "185f983a-3604-4eed-a44d-8b84c9023498")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 147.32 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e411b212-220f-4f02-9949-88f3258f5ead")
+		(property "Reference" "R4"
+			(at 145.796 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 148.844 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 147.32 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$1"
+			(uuid "b175ad1f-b636-4d06-b407-4148d222330c")
+		)
+		(pin "P$2"
+			(uuid "16f7e433-29df-425d-b18e-3397da0557ba")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 132.08 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e740858c-a0c0-49b5-9bc2-e13fc0c0c6c1")
+		(property "Reference" "R1"
+			(at 130.556 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 131.064 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 132.08 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$2"
+			(uuid "e8d0e6a6-09fc-4ca3-a321-6171477d0500")
+		)
+		(pin "P$1"
+			(uuid "137383ce-c3c0-49b9-97cd-bd6cc44706b3")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-HOLE3.2")
+		(at 210.82 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed1c50f7-2030-4351-8424-1cdbb9a8de45")
+		(property "Reference" "H1"
+			(at 212.852 37.5158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-HOLE3.2"
+			(at 212.852 40.5638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:3,2"
+			(at 210.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:RESISTORAXIAL-0.3-KIT")
+		(at 152.4 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee14133a-5f18-477d-be56-fdc4bc7aa6e0")
+		(property "Reference" "R5"
+			(at 150.876 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" ""
+			(at 153.924 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" "led-cube_V2:AXIAL-0.3-KIT"
+			(at 152.4 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P$2"
+			(uuid "c3d6059e-e6c5-42f8-8137-dae4ef4ce46f")
+		)
+		(pin "P$1"
+			(uuid "ffdbcbed-a502-45f7-81e8-e0a61f84e3cd")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:74595N")
+		(at 175.26 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4731553-3549-4e24-bf90-b12b729bbed9")
+		(property "Reference" "U2"
+			(at 170.18 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SN74HC595N"
+			(at 170.18 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:DIP16"
+			(at 175.26 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "507b1b8c-2888-4cd5-b67e-4ad57e5cee2e")
+		)
+		(pin "1"
+			(uuid "c326cc38-6488-4f29-a4bd-01bb885db047")
+		)
+		(pin "8"
+			(uuid "1454e1ef-91f7-4a96-b3ce-923672999e48")
+		)
+		(pin "3"
+			(uuid "d267c212-24e1-4a9d-9cef-86a5d1086047")
+		)
+		(pin "4"
+			(uuid "af498f1c-91a4-4a2d-95e2-d8d1d2850630")
+		)
+		(pin "5"
+			(uuid "b59f2b15-f84b-43b4-8b7b-aca66d07b46b")
+		)
+		(pin "6"
+			(uuid "556826de-22b4-4803-b77b-79c8ba4b6872")
+		)
+		(pin "7"
+			(uuid "d6b64246-9d93-4005-94ca-cc4036102d2a")
+		)
+		(pin "9"
+			(uuid "93df9c1b-c9ea-425c-aad0-2b2b376a90d3")
+		)
+		(pin "10"
+			(uuid "21a16b10-d179-4aed-8b00-1d6780f00ef5")
+		)
+		(pin "11"
+			(uuid "14e33697-749c-4ca3-a4aa-fe79fa833f54")
+		)
+		(pin "16"
+			(uuid "86eb272a-633b-4101-89f2-cc0a70200073")
+		)
+		(pin "15"
+			(uuid "64e6b87e-3072-4854-a000-aa485cbc5e2f")
+		)
+		(pin "12"
+			(uuid "ce68b8cc-d6c9-4ac9-ba7c-42957c8336d2")
+		)
+		(pin "13"
+			(uuid "8da0e06c-fef9-4095-b9ac-0d1cae11349f")
+		)
+		(pin "14"
+			(uuid "31854082-8c7c-4ca0-85c1-aa433de21540")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 142.24 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f91d202e-a1d6-480c-afdb-8dd56bad904b")
+		(property "Reference" "L3"
+			(at 141.6558 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 144.7038 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 142.24 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "a27b0df3-bae1-4013-ad77-14770179e9c1")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 307.34 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc1b7017-7794-48d4-839a-abb6a7992b8f")
+		(property "Reference" "R3_6"
+			(at 310.134 123.8758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 310.134 126.9238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 307.34 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "23d4af9e-a669-4789-bc07-09d430ecf745")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R3_6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 378.46 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe0f4035-57ed-4dd5-9f54-358d9f3b5ad4")
+		(property "Reference" "R4_2"
+			(at 381.254 113.7158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 381.254 116.7638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 378.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 378.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "df66c2e6-6f02-4abb-bb0a-c5441931f19c")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R4_2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "led-cube_V2-eagle-import:MOUNT-PAD-ROUND2.8")
+		(at 482.6 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe20b539-9123-45a2-a6e9-8e171d2e37e5")
+		(property "Reference" "R6_4"
+			(at 485.394 118.7958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MOUNT-PAD-ROUND2.8"
+			(at 485.394 121.8438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "led-cube_V2:2,8-PAD"
+			(at 482.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 482.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 482.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B2,8"
+			(uuid "4709f0fd-a57a-47c8-a515-b97c5fb11d2b")
+		)
+		(instances
+			(project "led_cube_pcb"
+				(path "/835a5487-6612-49d4-b7cc-90fe81fbd2bc"
+					(reference "R6_4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

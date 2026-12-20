@@ -8,27 +8,36 @@ The cube consists of 216 LEDs arranged in a 6×6×6 matrix and is controlled by 
 
 ## Features
 
-- 216 LEDs arranged in a 6×6×6 matrix
-- Custom-designed PCB
-- Arduino Uno R3
-- 3D-printed enclosure
-- LED layer assembly jig
-- Programmable LED animations
+* 216 LEDs arranged in a 6×6×6 matrix
+* Custom-designed PCB
+* Arduino Uno R3
+* 3D-printed enclosure
+* LED layer assembly jig
+* Programmable LED animations
 
 ## Repository Contents
 
-- PCB design files
-- 3D model of the enclosure
-- 3D model of the assembly jig
-- Example Arduino code
+* PCB design files
+* 3D model of the enclosure
+* 3D model of the assembly jig
+* Example Arduino code
 
 ## Inspiration
 
 Our project was inspired by the following build:
 
-- [Original Instructables guide](https://www.instructables.com/6x6x6-Arduino-LED-Cube/)
-- [Original creator's YouTube video](https://youtu.be/n8rBFeOiq94)
+* [Original Instructables guide](https://www.instructables.com/6x6x6-Arduino-LED-Cube/)
+* [Original creator's YouTube video](https://youtu.be/n8rBFeOiq94)
 
 ## About
 
 This was one of my first attempts at designing my own electronics. A project I still enjoy looking back on.
+
+\## License
+
+
+
+\- Firmware is licensed under the \[MIT License](LICENSE-MIT.txt).
+
+\- Hardware and mechanical design files are licensed under the \[CERN Open Hardware Licence v2 – Permissive](LICENSE-HARDWARE.txt).
+
