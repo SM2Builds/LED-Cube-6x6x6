@@ -6,6 +6,12 @@ Inspired by an existing Arduino LED cube build, I designed a custom PCB, a 3D-pr
 
 The cube consists of 216 LEDs arranged in a 6×6×6 matrix and is controlled by an Arduino Uno R3, which plugs directly into the custom PCB.
 
+## Build Video
+
+[![6x6x6 LED Cube Build](https://img.youtube.com/vi/OHucRorkS9w/maxresdefault.jpg)](https://www.youtube.com/watch?v=OHucRorkS9w)
+
+[Watch the build on YouTube](https://www.youtube.com/watch?v=OHucRorkS9w)
+
 ## Features
 
 * 216 LEDs arranged in a 6×6×6 matrix
